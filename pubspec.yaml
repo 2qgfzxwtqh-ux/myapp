@@ -1,0 +1,70 @@
+name: test_app
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # State management
+  flutter_riverpod: ^3.0.3
+
+  # Dialog & UI helpers
+  awesome_dialog: ^3.3.0
+
+  # Calendar
+  table_calendar: ^3.2.0
+
+  # Local database
+  sqflite: ^2.4.2
+  path: ^1.9.1
+
+  # Notifications
+  flutter_local_notifications: ^19.5.0
+
+  # Prevent screen sleep
+  wakelock_plus: ^1.4.0
+
+  # Charts for statistics
+  fl_chart: ^0.71.0
+
+  # Sound on session end
+  flutter_ringtone_player: ^4.0.0+4
+
+  # Dates & formatting
+  intl: ^0.20.2
+
+  # Provider (optional)
+  provider: ^6.1.5+1
+
+  # Animations
+  flutter_animate: ^4.5.2
+
+dependency_overrides:
+  vector_math: ^2.1.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+  # ✅ App launcher icon
+  flutter_launcher_icons: ^0.13.1
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/icon/app_icon.png"
+  min_sdk_android: 21
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/icon/
